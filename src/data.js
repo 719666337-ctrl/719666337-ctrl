@@ -8,7 +8,7 @@
 const CONFIG = {
   brand: "RUNJING HARDWARE",     // 公司英文名
   brandCN: "闰璟五金",              // 公司中文名
-  whatsapp: "18665490037",       // ⚠️ WhatsApp 号码：国家码+手机号，不带 + 和空格
+  whatsapp: "86 18665490037",       // ⚠️ WhatsApp 号码：国家码+手机号，不带 + 和空格
   email: "zhouxy8023@163.com",      // ⚠️ 你的邮箱
   facebook: "https://www.facebook.com/yourpage",  // ⚠️ Facebook 公司主页链接
   x: "https://x.com/yourpage",     // ⚠️ X（Twitter）主页链接
